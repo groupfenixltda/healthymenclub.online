@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HoneyPower — What You Should Know First</title>
+<meta name="description" content="An independent paid overview of HoneyPower with practical purchasing guidance, ingredient details and a checklist for evaluating the offer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1C2630;--ink-soft:#4D5F6E;--paper:#F9FAFB;--fog:#EEF2F6;--rule:#C5CED8;
+  --accent:#2E6889;--accent-light:#D2E4EF;--accent-dark:#1E4F6D;--on-accent:#1C2630;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --sans:"DM Sans","Helvetica Neue",Arial,sans-serif;
+  color-scheme:light;box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--ink:#E0E8ED;--ink-soft:#8FA3B2;--paper:#141A20;--fog:#1C2730;--rule:#2E3D48;--accent:#6AADCF;--accent-light:#1E3545;--accent-dark:#8DC5E0;color-scheme:dark}
+}
+:root[data-theme="dark"]{--ink:#E0E8ED;--ink-soft:#8FA3B2;--paper:#141A20;--fog:#1C2730;--rule:#2E3D48;--accent:#6AADCF;--accent-light:#1E3545;--accent-dark:#8DC5E0;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:1.125rem;line-height:1.72;-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+.top-bar{background:var(--accent);color:var(--accent-light);font-family:var(--sans);font-size:.75rem;text-align:center;padding:.45rem 1rem;letter-spacing:.02em}
+.masthead{border-bottom:1px solid var(--rule);padding:1rem 1.25rem}
+.masthead-inner{max-width:42rem;margin:0 auto;display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.brand{font-family:var(--sans);font-weight:800;font-size:1.2rem;letter-spacing:-.015em;color:var(--ink);text-decoration:none}
+.section-label{font-family:var(--sans);font-size:.8rem;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.06em}
+
+main{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+.headline{font-family:var(--sans);font-weight:800;font-size:clamp(1.8rem,4.8vw,2.75rem);line-height:1.12;letter-spacing:-.02em;margin:2.75rem 0 .85rem}
+.subtitle{font-size:1.2rem;line-height:1.5;color:var(--ink-soft);margin:0 0 1.25rem}
+.meta{font-family:var(--sans);font-size:.85rem;color:var(--ink-soft);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:.7rem 0;margin-bottom:2rem}
+.meta strong{color:var(--ink)}
+h2{font-family:var(--sans);font-weight:800;font-size:1.5rem;line-height:1.2;letter-spacing:-.01em;margin:2.75rem 0 .85rem}
+h3{font-family:var(--sans);font-weight:600;font-size:1.15rem;margin:0 0 .5rem}
+p{margin:0 0 1.2rem}
+
+.opener::first-letter{font-family:var(--sans);font-weight:800;float:left;font-size:3.8rem;line-height:.85;padding:.3rem .55rem 0 0;color:var(--accent)}
+.callout{font-size:1.4rem;line-height:1.4;font-style:italic;border-left:4px solid var(--accent);padding:.25rem 0 .25rem 1.3rem;margin:2.25rem 0;color:var(--ink-soft)}
+
+.checklist{background:var(--fog);border-radius:6px;padding:1.6rem 1.5rem 1rem;margin:2.25rem 0}
+.checklist h3{margin:0 0 .85rem;font-size:1.15rem}
+.checklist ul{list-style:none;padding:0;margin:0 0 .75rem}
+.checklist li{position:relative;padding:.4rem 0 .4rem 2rem;border-bottom:1px solid var(--rule)}
+.checklist li:last-child{border-bottom:0}
+.checklist li::before{content:"";position:absolute;left:0;top:.7rem;width:1.1rem;height:1.1rem;border:2px solid var(--accent);border-radius:3px}
+.checklist li::after{content:"\2713";position:absolute;left:.18rem;top:.38rem;color:var(--accent);font-family:var(--sans);font-weight:800;font-size:.9rem}
+.checklist .note{font-family:var(--sans);font-size:.9rem;font-weight:600;color:var(--ink-soft)}
+
+.info-box{border:1px solid var(--rule);border-radius:8px;padding:1.25rem 1.25rem .5rem;margin:1.75rem 0}
+.info-box h3{font-size:.95rem;color:var(--accent)}
+
+.steps{margin:1.5rem 0 2rem;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-left:2.75rem;margin-bottom:1.2rem}
+.steps li::before{content:counter(s);position:absolute;left:0;top:.05rem;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--accent);color:var(--paper);font-family:var(--sans);font-weight:700;font-size:.95rem;display:grid;place-items:center}
+.steps strong{font-family:var(--sans)}
+
+.ingredients{display:grid;grid-template-columns:1fr;gap:0;margin:1.5rem 0 2rem;border-top:2px solid var(--accent)}
+@media(min-width:600px){.ingredients{grid-template-columns:1fr 1fr;column-gap:1.75rem}}
+.ing{padding:1rem 0;border-bottom:1px solid var(--rule)}
+.ing h3{font-size:1.05rem;margin:0 0 .1rem}
+.ing .tag{font-family:var(--sans);font-size:.75rem;color:var(--accent);font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin-bottom:.35rem}
+.ing p{margin:0;font-size:.98rem;line-height:1.6}
+.source-note{font-family:var(--sans);font-size:.85rem;color:var(--ink-soft);margin-top:.5rem}
+
+.offer-block{background:var(--fog);border-radius:6px;padding:1.85rem 1.5rem 1.5rem;margin:2.5rem 0}
+.offer-block h2{margin-top:0}
+.offer-block .points{list-style:none;padding:0;margin:0 0 1.25rem}
+.offer-block .points li{position:relative;padding:.3rem 0 .3rem 1.5rem;font-family:var(--sans);font-size:1rem}
+.offer-block .points li::before{content:"\2713";position:absolute;left:0;color:var(--accent);font-weight:800}
+
+.card{background:var(--paper);border-radius:8px;padding:1rem 1.15rem;border-left:3px solid var(--accent-light);margin-bottom:.85rem}
+.card .label{font-family:var(--sans);font-size:.85rem;font-weight:700;color:var(--accent);margin-bottom:.3rem}
+.card p{margin:0;font-size:1rem;line-height:1.55;font-style:italic}
+.card .attr{font-family:var(--sans);font-size:.8rem;font-weight:600;margin-top:.4rem}
+.card .attr span{font-weight:400;color:var(--ink-soft)}
+
+.cta{text-align:center;margin:1.5rem 0}
+.btn{display:inline-block;background:var(--accent);color:#fff;font-family:var(--sans);font-weight:800;font-size:1.1rem;text-decoration:none;padding:1.05rem 1.75rem;border-radius:6px;box-shadow:0 3px 0 var(--accent-dark);transition:transform .08s;max-width:100%}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--accent-dark)}
+.btn small{display:block;font-weight:500;font-size:.78rem;margin-top:.15rem;opacity:.85}
+.cta .sub{font-family:var(--sans);font-size:.8rem;color:var(--ink-soft);margin:.75rem 0 0}
+
+.compare-wrap{overflow-x:auto}
+.compare{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.92rem;margin:1rem 0 1.25rem;background:var(--paper);border-radius:6px}
+.compare th,.compare td{text-align:left;padding:.65rem .7rem;border-bottom:1px solid var(--rule)}
+.compare th{font-size:.8rem;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-soft)}
+.compare td:last-child{text-align:right;white-space:nowrap}
+.compare tr:last-child td{font-weight:700;color:var(--accent);border-bottom:0}
+
+.guarantee{display:flex;gap:1.15rem;align-items:start;border:2px solid var(--accent);border-radius:8px;padding:1.25rem;margin:1.25rem 0;background:var(--paper)}
+.seal{flex-shrink:0;width:4.5rem;height:4.5rem;border-radius:50%;background:var(--accent);color:var(--paper);display:grid;place-items:center;text-align:center;font-family:var(--sans);font-weight:800;line-height:1.05;font-size:.78rem}
+.seal b{font-size:1.4rem;display:block}
+.guarantee div h3{margin:0 0 .4rem;font-size:1.1rem}
+.guarantee div p{margin:0;font-size:1rem}
+@media(max-width:480px){.guarantee{flex-direction:column;align-items:center;text-align:center}}
+
+.faq{margin:2rem 0}
+.faq details{border-bottom:1px solid var(--rule);padding:.9rem 0}
+.faq summary{font-family:var(--sans);font-weight:600;font-size:1rem;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--accent);flex-shrink:0}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{margin:.6rem 0 0;font-size:1rem}
+
+.closing{background:var(--fog);border-radius:6px;padding:1.5rem 1.5rem .75rem;margin:2.25rem 0}
+
+footer{border-top:1px solid var(--rule);margin-top:3.5rem;padding:2rem 1.25rem 6rem;font-family:var(--sans);font-size:.78rem;line-height:1.55;color:var(--ink-soft)}
+footer .inner{max-width:42rem;margin:0 auto}
+footer p{margin:0 0 .85rem}
+
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--paper);border-top:1px solid var(--rule);padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom,0px));display:flex;justify-content:center;transform:translateY(110%);transition:transform .25s;z-index:20}
+.sticky.show{transform:none}
+.sticky .btn{font-size:.95rem;padding:.75rem 1.3rem;width:100%;max-width:24rem;text-align:center}
+@media(prefers-reduced-motion:reduce){.sticky{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="top-bar">Independent product overview &middot; Paid advertisement</div>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="brand" href="#">Fieldstone Health</a>
+    <span class="section-label">Men's Wellness</span>
+  </div>
+</header>
+
+<main>
+<article>
+
+<h1 class="headline">HoneyPower: What You Should Know Before Ordering</h1>
+<p class="subtitle">A practical guide to the label, the ingredients and the purchase terms — written for anyone evaluating this product.</p>
+<div class="meta">Published by <strong>Fieldstone Health</strong> &middot; independent paid overview &middot; not a testimonial, endorsement or medical recommendation</div>
+
+<p class="opener">Before adding any supplement to a routine, the most useful step is a simple one: read the label. This page walks through what to look for in the HoneyPower product listing and how to evaluate the offer on its own terms.</p>
+<p>No dramatic story. No countdown timer. Just the information a buyer should review before deciding whether this product belongs in a shopping cart.</p>
+<p>HoneyPower is sold as a dietary supplement for men. The links on this page lead to the seller's offer. This publisher may earn a commission on purchases made through those links.</p>
+
+<h2>Start with the basics</h2>
+<p>A supplement purchase makes the most sense when the buyer's everyday habits are already in decent shape. Sleep, diet, hydration and regular movement are still the foundation.</p>
+<p>No capsule replaces those things, and any product that implies otherwise deserves extra scrutiny.</p>
+<p class="callout">"The label tells you what is in the bottle. Everything else is marketing."</p>
+
+<div class="checklist">
+  <h3>Before you order — a quick self-check</h3>
+  <ul>
+    <li>Have you read the full ingredient list and serving directions?</li>
+    <li>Have you checked whether any ingredient could interact with a current medication?</li>
+    <li>Is the total order cost — including shipping and any recurring charges — clear?</li>
+    <li>Do you know the seller's refund policy and how to reach their support team?</li>
+    <li>Are your expectations based on the product label, not on advertising claims?</li>
+  </ul>
+  <p class="note">This is a purchasing checklist. It does not assess health status or recommend a course of action.</p>
+</div>
+
+<h2>What is listed in the formula</h2>
+<p>The ingredient names below come from the product description provided by the seller. They are listed here for reference only. Confirm the current label directly with the seller before purchasing.</p>
+<p>No benefit, outcome or mechanism of action is asserted on this page.</p>
+
+<div class="ingredients">
+  <div class="ing"><h3>Tongkat Ali</h3><div class="tag">Botanical</div><p>Verify the extract ratio and amount per serving on the label. A name on a list is not evidence of an effect.</p></div>
+  <div class="ing"><h3>Maca Root</h3><div class="tag">Botanical</div><p>Different forms exist. Check whether the label specifies raw, gelatinized or concentrated extract and in what amount.</p></div>
+  <div class="ing"><h3>Panax Ginseng</h3><div class="tag">Botanical</div><p>Look for the species and standardization details. Products vary significantly in what they deliver per serving.</p></div>
+  <div class="ing"><h3>L-Arginine</h3><div class="tag">Amino acid</div><p>Review the dosage listed. Ask a healthcare professional about suitability, especially if you take blood pressure medication.</p></div>
+  <div class="ing"><h3>Saw Palmetto</h3><div class="tag">Botanical</div><p>Check the plant part and extract method. Its inclusion does not mean the product addresses any specific condition.</p></div>
+  <div class="ing"><h3>Muira Puama</h3><div class="tag">Botanical</div><p>Traditional use in one region does not establish safety or efficacy in a finished supplement product. Check the label amount.</p></div>
+  <div class="ing"><h3>Tribulus Terrestris</h3><div class="tag">Botanical</div><p>Look for saponin content and serving amount. Presence in a formula is not proof of a hormonal or physiological outcome.</p></div>
+  <div class="ing"><h3>Zinc</h3><div class="tag">Mineral</div><p>An essential trace mineral. Review the form and amount. Excessive zinc intake from multiple sources can cause issues — check your total daily intake.</p></div>
+</div>
+<p class="source-note">This list reflects the product description at the time of writing. The seller's current label is the authoritative source. No manufacturing or testing certification is claimed on this page.</p>
+
+<div class="info-box">
+  <h3>A note on professional guidance</h3>
+  <p>This page cannot determine whether HoneyPower is appropriate for any individual. A qualified healthcare professional can review the complete label in the context of your health history, current medications and personal goals.</p>
+  <p>No doctor, pharmacist or nutritionist has endorsed this page.</p>
+</div>
+
+<h2>Three things worth verifying</h2>
+<ol class="steps">
+  <li><strong>The current label.</strong> Ingredients, amounts and directions can change between production runs. Always check the seller's most recent listing.</li>
+  <li><strong>Individual suitability.</strong> Botanical ingredients are not universally safe. If you take medication or manage any health condition, ask a professional first.</li>
+  <li><strong>The real cost.</strong> Look at the full order total — per-bottle price, shipping, taxes and whether the checkout includes a subscription or auto-ship option.</li>
+</ol>
+
+<section class="offer-block" aria-labelledby="o1">
+  <h2 id="o1">Review the offer details before choosing a package</h2>
+  <ul class="points">
+    <li>Read the complete ingredient list and serving directions</li>
+    <li>Understand the total cost of each package option</li>
+    <li>Check whether a subscription or recurring charge applies</li>
+    <li>Review the refund policy and return process</li>
+  </ul>
+  <div class="card"><div class="label">Product information</div><p>A label is more reliable than a landing page. Read the full ingredient panel before making a decision.</p><div class="attr">Label review <span>— purchasing checklist</span></div></div>
+  <div class="card"><div class="label">Expectations</div><p>No personal result or customer experience is presented on this page. Evaluate the information at your own pace.</p><div class="attr">Independent overview <span>— purchasing checklist</span></div></div>
+  <div class="cta"><a class="btn cta-out" href="https://usehoneypower.us/dtc2/?aid=3632439">See HoneyPower product details<small>Review the current offer on the seller's site</small></a><p class="sub">Check the label and terms before placing an order</p></div>
+</section>
+
+<h2>Put the purchase in context</h2>
+<p>A dietary supplement is one line item in a broader routine. Sleep, stress management, regular check-ups and honest conversations with a healthcare provider carry more weight than any capsule.</p>
+<p>If HoneyPower sounds worth trying, treat the purchase the way you would treat any other — by reading the fine print first.</p>
+
+<div class="card"><div class="label">Professional guidance</div><p>Questions about personal suitability belong in a conversation with someone who knows your health history — not on a product page.</p><div class="attr">General information <span>— not medical advice</span></div></div>
+<div class="card"><div class="label">Daily foundations</div><p>Meals, sleep and movement matter regardless of whether a supplement is purchased. No product changes that.</p><div class="attr">General information <span>— not medical advice</span></div></div>
+
+<div class="cta"><a class="btn cta-out" href="https://usehoneypower.us/dtc2/?aid=3632439">Explore current HoneyPower packages<small>Compare options and pricing</small></a><p class="sub">Confirm the total cost and payment terms on the seller's site</p></div>
+
+<section class="offer-block" aria-labelledby="o2">
+  <h2 id="o2">Cost and return conditions at a glance</h2>
+  <div class="compare-wrap"><table class="compare">
+    <tr><th>Detail</th><th>Where to check</th></tr>
+    <tr><td>Serving count and package size</td><td>Product label</td></tr>
+    <tr><td>Price per unit and order total</td><td>Seller's checkout</td></tr>
+    <tr><td>Shipping cost and delivery time</td><td>Order summary</td></tr>
+    <tr><td>Subscription, auto-ship or renewal terms</td><td>Checkout terms</td></tr>
+  </table></div>
+  <div class="guarantee"><div class="seal"><span><b>Read</b>return<br>terms</span></div><div><h3>Understand the refund policy first</h3><p>Before ordering, confirm the return window, any restocking fees, who pays return shipping and how to contact support. This page does not guarantee any refund terms.</p></div></div>
+  <div class="cta"><a class="btn cta-out" href="https://usehoneypower.us/dtc2/?aid=3632439">Review HoneyPower pricing and terms<small>See available packages on the next page</small></a><p class="sub">Review all conditions before confirming a purchase</p></div>
+</section>
+
+<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Common questions about HoneyPower</h2>
+  <details><summary>What is HoneyPower?</summary><p>HoneyPower is sold as a dietary supplement for men. The seller's label should list the full formula, serving directions and any warnings. This page is not the product label.</p></details>
+  <details><summary>Is this a prescription product?</summary><p>No. Dietary supplements are not medications. They are not reviewed or approved by the FDA for the treatment of any condition. Consult a healthcare professional for medical concerns.</p></details>
+  <details><summary>Does this page guarantee results?</summary><p>No. This page makes no claim about outcomes, timelines or personal experiences. No testimonial or clinical study is presented.</p></details>
+  <details><summary>Can I take it with other medications?</summary><p>This page cannot answer that question. Show the full label to a qualified healthcare professional, especially if you take prescription medication.</p></details>
+  <details><summary>Will I be charged on a recurring basis?</summary><p>Check the seller's checkout page for subscription, auto-ship or recurring billing terms before completing a purchase. This page does not control or verify the seller's billing.</p></details>
+  <details><summary>What if I want a refund?</summary><p>Read the seller's written return policy before ordering. Note the return window, exclusions and support contact. This page cannot process refunds.</p></details>
+  <details><summary>Where do the buttons on this page go?</summary><p>All buttons link to the seller's HoneyPower offer page. This publisher may earn a commission on purchases made through those links.</p></details>
+</section>
+
+<div class="closing">
+  <p>Take the time you need. A good decision is built on information, not urgency.</p>
+  <p>If the product interests you, start with the label and the seller's terms. If it does not, nothing on this page changes that.</p>
+</div>
+<p style="font-family:var(--sans);font-size:.95rem;color:var(--ink-soft)">— Fieldstone Health</p>
+
+<div class="cta" style="margin:2rem 0"><a class="btn cta-out" href="https://usehoneypower.us/dtc2/?aid=3632439">View the current HoneyPower offer<small>Review pricing, ingredients and terms</small></a></div>
+
+</article>
+</main>
+
+<footer>
+  <div class="inner">
+    <p><strong>Advertising disclosure:</strong> This page is an independent paid advertisement, not a news article, editorial or customer testimonial. The publisher may receive compensation for purchases made through links on this page. No customer ratings, medical endorsements or verified results are presented. Confirm all product details and purchase terms directly with the seller.</p>
+    <p>These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. Individual results may vary. The information on this page is not medical advice; always consult a qualified healthcare professional before starting any supplement, especially if you are taking medication or have a medical condition.</p>
+    <p>This site is not part of the Facebook website or Meta Platforms, Inc. Additionally, this site is NOT endorsed by Facebook in any way. FACEBOOK is a trademark of Meta Platforms, Inc.</p>
+    <p style="margin-top:.75rem">&copy; 2026 Fieldstone Health. Independent affiliate page. HoneyPower belongs to its respective owner.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <a class="btn cta-out" href="https://usehoneypower.us/dtc2/?aid=3632439" tabindex="-1">See the HoneyPower offer</a>
+</div>
+
+<script>
+(function(){
+  try{
+    var qs=window.location.search;
+    if(qs){
+      document.querySelectorAll('a.cta-out').forEach(function(a){
+        var h=a.getAttribute('href');
+        a.setAttribute('href',h+(h.indexOf('?')>-1?'&'+qs.slice(1):qs));
+      });
+    }
+  }catch(e){}
+  var sticky=document.getElementById('sticky');
+  function update(){
+    var show=window.scrollY>window.innerHeight*1.2&&
+      (window.innerHeight+window.scrollY)<document.body.scrollHeight-400;
+    sticky.classList.toggle('show',show);
+    sticky.setAttribute('aria-hidden',show?'false':'true');
+    sticky.querySelector('a').tabIndex=show?0:-1;
+  }
+  window.addEventListener('scroll',update,{passive:true});
+})();
+</script>
+</body>
+</html>
+
